@@ -42,6 +42,8 @@
 - [Art. 39. · Compiti delle regioni](art-039.md)
 - [Art. 40. · Compiti dei comuni](art-040.md)
 - [art. 41](art-041.md)
+- [Art. 41-bis. · (Conferenza nazionale sulle politiche dell'handicap.)](art-041-bis.md)
+- [Art. 41-ter. · (Progetti sperimentali.)](art-041-ter.md)
 - [Art. 42. · Copertura finanziaria](art-042.md)
 - [Art. 43. · Abrogazioni](art-043.md)
 - [Art. 44. · Entrata in vigore](art-044.md)
