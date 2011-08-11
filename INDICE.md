@@ -33,7 +33,7 @@
 - [Art. 29. · Esercizio del diritto di voto](art-029.md)
 - [Art. 30. · Partecipazione](art-030.md)
 - [Art. 31. · Riserva di alloggi](art-031.md)
-- [Art. 33. · Agevolazioni](art-033.md)
+- [Art. 33.](art-033.md)
 - [Art. 34. · Protesi e ausili tecnici](art-034.md)
 - [Art. 35. · Ricovero del minore handicappato](art-035.md)
 - [Art. 36. · Aggravamento delle sanzioni penali](art-036.md)
