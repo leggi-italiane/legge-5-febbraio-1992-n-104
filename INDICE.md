@@ -16,7 +16,7 @@
 - [Art. 12. · Diritto all'educazione e all'istruzione](art-012.md)
 - [Art. 13. · Integrazione scolastica](art-013.md)
 - [Art. 14. · Modalita' di attuazione dell'integrazione](art-014.md)
-- [Art. 15. · (Gruppi per l'inclusione scolastica).](art-015.md)
+- [Art. 15. · (Gruppi per l'inclusione scolastica)](art-015.md)
 - [Art. 16. · Valutazione del rendimento e prove d'esame](art-016.md)
 - [Art. 17. · Formazione professionale](art-017.md)
 - [Art. 18. · Integrazione lavorativa](art-018.md)
