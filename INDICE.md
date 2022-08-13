@@ -4,6 +4,7 @@
 - [preambolo](altro/preamble.md)
 - [Art. 1. · Finalita'](art-001.md)
 - [Art. 2. · Principi generali](art-002.md)
+- [Art. 2-bis. · (Divieto di discriminazione).](art-002-bis.md)
 - [Art. 3. · Soggetti aventi diritto](art-003.md)
 - [Art. 4. · Accertamento dell'handicap](art-004.md)
 - [Art. 5. · Principi generali per i diritti della persona handicappata](art-005.md)
