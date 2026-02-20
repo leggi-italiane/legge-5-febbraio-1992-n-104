@@ -6,7 +6,7 @@
 - [Art. 2. · Principi generali](art-002.md)
 - [Art. 2-bis. · (Divieto di discriminazione).](art-002-bis.md)
 - [Art. 3. · Persona con disabilita' avente diritto ai sostegni](art-003.md)
-- [Art. 4. · (Riconoscimento della condizione di disabilita' attraverso la valutazione di base).](art-004.md)
+- [Art. 4. · (Riconoscimento della condizione di disabilita' attraverso la valutazione di base)](art-004.md)
 - [Art. 5. · Principi generali per i diritti della persona handicappata](art-005.md)
 - [Art. 5-bis. · (Accomodamento ragionevole).](art-005-bis.md)
 - [Art. 6. · Prevenzione e diagnosi precoce](art-006.md)
